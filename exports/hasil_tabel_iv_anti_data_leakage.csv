@@ -1,0 +1,9 @@
+﻿Konfigurasi,Kondisi,Akurasi (%),Presisi (%),Recall (%),F1-Score (%),FAR (%),FRR (%),Salah Identifikasi Diterima (%),Waktu Inferensi (ms)
+Baseline (LBPH + Bhattacharyya),Cahaya Normal,99.24,99.36,99.36,99.3,100.0,0.0,0.76,181.31
+Baseline (LBPH + Bhattacharyya),Cahaya Rendah,12.21,8.68,12.31,6.82,0.0,100.0,0.0,145.92
+CNN Normal (tanpa preprocessing),Cahaya Normal,94.66,97.26,94.74,94.33,49.54,9.16,0.76,80.38
+CNN Normal (tanpa preprocessing),Cahaya Rendah,41.22,39.0,41.54,35.49,0.0,92.37,0.0,80.85
+CNN + Gaussian Blur,Cahaya Normal,97.71,98.08,97.82,97.75,39.35,5.34,0.76,83.74
+CNN + Gaussian Blur,Cahaya Rendah,77.1,79.32,77.05,73.74,3.24,76.34,0.76,79.51
+CNN + Gaussian + Otsu,Cahaya Normal,95.42,97.01,95.51,94.86,45.83,9.92,0.76,98.86
+CNN + Gaussian + Otsu,Cahaya Rendah,95.42,96.34,95.51,95.32,46.76,11.45,0.76,92.92
